@@ -11,107 +11,59 @@
 ## 🎯 What is TokenBank? | 什么是 TokenBank? | TokenBankとは?
 
 **English:**
-TokenBank is a peer-to-peer marketplace for trading AI API credits.
+TokenBank is a peer-to-peer marketplace for trading AI API credits and mirrored/exported tokens.
 
 **中文:**
-TokenBank 是一个 AI API 额度交易平台，帮助用户买卖闲置的 AI 订阅额度。
+TokenBank 是一个 AI API 额度和镜像代币交易平台，帮助用户买卖闲置的 AI 订阅额度和镜像导出token。
 
 **日本語:**
-TokenBankは、AI APIクレジットを取引するピアツーピア市場です。
+TokenBankは、AI APIクレジットとミラートークンを取引するピアツーピア市場です。
+
+---
+
+## 📦 What We Trade | 可交易的产品 | 取引可能な商品
+
+### 🤖 AI API Subscriptions | AI API 订阅 | AI API サブスクリプション
+
+**English:**
+Direct API access to AI services (OpenAI, Anthropic, DeepSeek, etc.) at 30-50% of retail price.
+
+**中文:**
+以官方价格30-50%直接访问AI服务（OpenAI、Anthropic、DeepSeek等）的API。
+
+**日本語:**
+OpenAI、Anthropic、DeepSeekなどのAIサービスへの直接APIアクセスを市場価格の30-50%で提供。
+
+---
+
+### 🪞 Mirrored/Exported Tokens | 镜像导出Token | ミラー/エクスポートトークン
+
+**English:**
+Mirror API endpoints or export subscription tokens from existing AI services. Same functionality at lower cost.
+
+**中文:**
+镜像API端点或导出已有AI服务的订阅token，相同功能更低价格。
+
+**日本語:**
+既存のAIサービスのAPIエンドポイントをミラー、またはサブスクリプションフェアラーをエクスポート。機能は同じで更低な料金。
 
 ---
 
 ## 💡 Problem We Solve | 解决的问题 | 解决的问题
 
 **English:**
-- 💼 **For Sellers**: Have unused AI subscriptions? Sell to us at **30%** of retail price
-- 💰 **For Buyers**: Need AI API? Buy at **50%** of official prices
+- 💼 **For Sellers**: Have unused AI subscriptions or tokens? Sell to us at **30%** of retail price
+- 💰 **For Buyers**: Need AI API or mirrored tokens? Buy at **50%** of official prices
 - 🏪 **Platform**: Earns **20%** margin on every transaction
 
 **中文:**
-- 💼 **卖家**：有闲置的AI订阅？按官方价格的**30%**收购
-- 💰 **买家**：需要AI API？按官方价格的**50%**销售
+- 💼 **卖家**：有闲置的AI订阅或token？按官方价格的**30%**收购
+- 💰 **买家**：需要AI API或镜像token？按官方价格的**50%**销售
 - 🏪 **平台**：每笔交易赚取**20%**利润
 
 **日本語:**
-- 💼 **卖家**：未使用のAIサブスクリプション？市場価格の**30%**で買い取り
-- 💰 **买家**：AI APIが必要？市場価格の**50%**でお客户提供
-- 🏪 **プラットフォーム**：すべての取引で**20%**のマージン
-
-**Target Market: Japan** 🇯🇵 | 目标市场：日本 | 対象市場：日本
-
----
-
-## 💰 Business Model | 商业模式 | ビジネスモデル
-
-**English:**
-```
-Seller sells $100/month subscription
-         │
-         ▼ 30%
-TokenBank buys for $30
-         │
-         ▼ 50%
-Buyer pays $50
-         │
-Platform earns $20 (40% margin)
-```
-
-**中文:**
-```
-卖家以 $100/月 订阅
-         │
-         ▼ 30%
-TokenBank 以 $30 收购
-         │
-         ▼ 50%
-买家支付 $50
-         │
-平台赚取 $20 (40%利润)
-```
-
-**日本語:**
-```
-<minimax:tool_call>
-<invoke name="Write">
-<parameter name="content"># TokenBank 🏦
-
-**AI API Marketplace** | AI API 额度市场 | AI API クレジットマーケット
-
-*Buy at 30%, Sell at 50%, Earn 20% margin* | *3折收，5折卖，中间商赚差价* | *30%で買い取り、50%で売却、その差額が利益*
-
-🇨🇳 [中文](#中文) · 🇺🇸 [English](#english) · 🇯🇵 [日本語](#日本語)
-
----
-
-## 🎯 What is TokenBank? | 什么是 TokenBank? | TokenBankとは?
-
-**English:**
-TokenBank is a peer-to-peer marketplace for trading AI API credits.
-
-**中文:**
-TokenBank 是一个 AI API 额度交易平台，帮助用户买卖闲置的 AI 订阅额度。
-
-**日本語:**
-TokenBankは、AI APIクレジットを取引するピアツーピア市場です。
-
----
-
-## 💡 Problem We Solve | 解决的问题 | 解决的问题
-
-**English:**
-- 💼 **For Sellers**: Have unused AI subscriptions? Sell to us at **30%** of retail price
-- 💰 **For Buyers**: Need AI API? Buy at **50%** of official prices
-- 🏪 **Platform**: Earns **20%** margin on every transaction
-
-**中文:**
-- 💼 **卖家**：有闲置的AI订阅？按官方价格的**30%**收购
-- 💰 **买家**：需要AI API？按官方价格的**50%**销售
-- 🏪 **平台**：每笔交易赚取**20%**利润
-
-**日本語:**
-- 💼 **卖家**：未使用のAIサブスクリプション？市場価格の**30%**で買い取り
-- 💰 **买家**：AI APIが必要？市場価格の**50%**でお客户提供
+- 💼 **卖家**：未使用のAIサブスクリプションまたはトークン？市場価格の**30%**で買い取り
+- 💰 **买家**：AI APIまたはミラートークンが必要？市場価格の**50%**でお客户提供
 - 🏪 **プラットフォーム**：すべての取引で**20%**のマージン
 
 **Target Market: Japan** 🇯🇵 | 目标市场：日本 | 対象市場：日本
@@ -177,17 +129,17 @@ Seller sells $100/month subscription → TokenBank buys for $30 (30%) → Buyer 
 ### 🚀 Early Adopters | 早期用户 | 早期ユーザー
 
 **English:**
-- Have unused AI API subscriptions
+- Have unused AI API subscriptions or tokens
 - Need affordable AI API access
 - Want to be our beta user
 
 **中文:**
-- 有闲置的AI API订阅额度
+- 有闲置的AI API订阅或token
 - 需要便宜的AI API接入
 - 想成为我们的测试用户
 
 **日本語:**
-- 未使用のAI APIサブスクリプションを持っている
+- 未使用のAI APIサブスクリプションまたはトークンを持っている
 - 手頃なAI APIアクセスが必要
 - ベータ版ユーザーになりたい
 
@@ -196,13 +148,13 @@ Seller sells $100/month subscription → TokenBank buys for $30 (30%) → Buyer 
 ## 🌟 Our Vision | 我们的愿景 | 私たちの愿景
 
 **English:**
-We believe AI should be accessible to everyone. By creating a liquid market for AI API credits, we help companies monetize unused resources and give developers affordable access to powerful AI.
+We believe AI should be accessible to everyone. By creating a liquid market for AI API credits and tokens, we help companies monetize unused resources and give developers affordable access to powerful AI.
 
 **中文:**
-我们相信AI应该普惠所有人。通过创建AI API额度的流通市场，我们帮助公司变现闲置资源，让开发者以可承受的价格使用强大的AI。
+我们相信AI应该普惠所有人。通过创建AI API额度和token的流通市场，我们帮助公司变现闲置资源，让开发者以可承受的价格使用强大的AI。
 
 **日本語:**
-私たちはAIがすべての人にアクセス可能であるべきだと信じています。AI APIクレジットの流動的な市場を作成することで、企業が未使用のリソースを収益化し、開発者が手頃な価格でパワフルなAIにアクセスできるようになります。
+私たちはAIがすべての人にアクセス可能であるべきだと信じています。AI APIクレジットとトークンの流動的な市場を作成することで、企業が未使用のリソースを収益化し、開発者が手頃な価格でパワフルなAIにアクセスできるようになります。
 
 ---
 
@@ -211,7 +163,7 @@ We believe AI should be accessible to everyone. By creating a liquid market for 
 | Feature | Status |
 |---------|--------|
 | User Registration/Login | ✅ |
-| Seller Subscription Listing | ✅ |
+| Seller Subscription/Token Listing | ✅ |
 | Buyer Purchase Flow | ✅ |
 | USDT Wallet & Deposit | ✅ |
 | Seller Withdrawal | ✅ |
