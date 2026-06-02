@@ -201,19 +201,16 @@ TokenBank/
 ## 📞 Contact | 联系方式 | お問い合わせ
 
 **English:**
-- 📧 Email: [Your email]
+- 📧 Email: oveww@gmail.com
 - 💬 GitHub Issues
-- 🐦 Twitter: [Your Twitter]
 
 **中文:**
-- 📧 邮箱：[你的邮箱]
+- 📧 邮箱：oveww@gmail.com
 - 💬 GitHub Issues
-- 🐦 推特：[你的推特]
 
 **日本語:**
-- 📧 メール：[あなたのメール]
+- 📧 メール：oveww@gmail.com
 - 💬 GitHub Issues
-- 🐦 Twitter：[あなたのTwitter]
 
 ---
 
