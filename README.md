@@ -1,116 +1,227 @@
 # TokenBank 🏦
 
-> **AI API Marketplace** - Buy at 30%, Sell at 50%, Earn 20% margin
+**AI API Marketplace** | AI API 额度市场 | AI API クレジットマーケット
 
-[日本語](#日本語) | [English](#english) | [中文](#中文)
+*Buy at 30%, Sell at 50%, Earn 20% margin* | *3折收，5折卖，中间商赚差价* | *30%で買い取り、50%で売却、その差額が利益*
+
+🇨🇳 [中文](#中文) · 🇺🇸 [English](#english) · 🇯🇵 [日本語](#日本語)
 
 ---
 
-## 🎯 What is TokenBank?
+## 🎯 What is TokenBank? | 什么是 TokenBank? | TokenBankとは?
 
-TokenBank is a **peer-to-peer marketplace** for trading AI API credits.
+**English:**
+TokenBank is a peer-to-peer marketplace for trading AI API credits.
 
-- 🤖 **Sellers**: Have unused AI subscriptions (OpenAI, Claude, DeepSeek, Gemini...)? Sell them to us at **30%** of retail price
-- 💰 **Buyers**: Need AI API access? Buy credits at **50%** of official prices
+**中文:**
+TokenBank 是一个 AI API 额度交易平台，帮助用户买卖闲置的 AI 订阅额度。
+
+**日本語:**
+TokenBankは、AI APIクレジットを取引するピアツーピア市場です。
+
+---
+
+## 💡 Problem We Solve | 解决的问题 | 解决的问题
+
+**English:**
+- 💼 **For Sellers**: Have unused AI subscriptions? Sell to us at **30%** of retail price
+- 💰 **For Buyers**: Need AI API? Buy at **50%** of official prices
 - 🏪 **Platform**: Earns **20%** margin on every transaction
 
-**Target Market: Japan** 🇯🇵
+**中文:**
+- 💼 **卖家**：有闲置的AI订阅？按官方价格的**30%**收购
+- 💰 **买家**：需要AI API？按官方价格的**50%**销售
+- 🏪 **平台**：每笔交易赚取**20%**利润
+
+**日本語:**
+- 💼 **卖家**：未使用のAIサブスクリプション？市場価格の**30%**で買い取り
+- 💰 **买家**：AI APIが必要？市場価格の**50%**でお客户提供
+- 🏪 **プラットフォーム**：すべての取引で**20%**のマージン
+
+**Target Market: Japan** 🇯🇵 | 目标市场：日本 | 対象市場：日本
 
 ---
 
-## 💡 The Problem We Solve
+## 💰 Business Model | 商业模式 | ビジネスモデル
 
-### For AI API Providers (Sellers) 💼
-
-Your company has **idle AI API quotas** that are:
-- Wasting money every month
-- Can't be transferred to others
-- Expires if not used
-
-**Solution**: Sell your unused quotas to TokenBank → Get 30% value back
-
-### For AI API Consumers (Buyers) 💳
-
-AI API prices are **too expensive**:
-- OpenAI GPT-4: $60-120/1M tokens
-- Anthropic Claude: $40-80/1M tokens
-- Most developers can't afford it
-
-**Solution**: Buy from TokenBank at **50% of retail price**
-
----
-
-## 💰 Business Model
-
+**English:**
 ```
-┌─────────────────────────────────────────────────────────┐
-│                                                         │
-│   Seller's AI Subscription                              │
-│   (Worth $100/month retail)                             │
-│                                                         │
-│         │                                              │
-│         ▼ 30%                                          │
-│   TokenBank buys for $30                                │
-│                                                         │
-│         │                                              │
-│         ▼ 50%                                           │
-│   Buyer pays $50                                        │
-│                                                         │
-│         │                                              │
-│   Platform keeps $20 (40% margin)                      │
-│                                                         │
-└─────────────────────────────────────────────────────────┘
+Seller sells $100/month subscription
+         │
+         ▼ 30%
+TokenBank buys for $30
+         │
+         ▼ 50%
+Buyer pays $50
+         │
+Platform earns $20 (40% margin)
 ```
 
-**Platform earns $20 on every $100 transaction** ✅
+**中文:**
+```
+卖家以 $100/月 订阅
+         │
+         ▼ 30%
+TokenBank 以 $30 收购
+         │
+         ▼ 50%
+买家支付 $50
+         │
+平台赚取 $20 (40%利润)
+```
+
+**日本語:**
+```
+<minimax:tool_call>
+<invoke name="Write">
+<parameter name="content"># TokenBank 🏦
+
+**AI API Marketplace** | AI API 额度市场 | AI API クレジットマーケット
+
+*Buy at 30%, Sell at 50%, Earn 20% margin* | *3折收，5折卖，中间商赚差价* | *30%で買い取り、50%で売却、その差額が利益*
+
+🇨🇳 [中文](#中文) · 🇺🇸 [English](#english) · 🇯🇵 [日本語](#日本語)
 
 ---
 
-## 🌟 Our Vision
+## 🎯 What is TokenBank? | 什么是 TokenBank? | TokenBankとは?
 
-We believe AI should be **accessible to everyone**. 
+**English:**
+TokenBank is a peer-to-peer marketplace for trading AI API credits.
 
-By creating a liquid market for AI API credits, we:
-1. Help companies monetize unused AI resources
-2. Give developers affordable access to powerful AI
-3. Build the **largest AI API trading platform in Asia**
+**中文:**
+TokenBank 是一个 AI API 额度交易平台，帮助用户买卖闲置的 AI 订阅额度。
+
+**日本語:**
+TokenBankは、AI APIクレジットを取引するピアツーピア市場です。
 
 ---
 
-## 🤝 Looking For
+## 💡 Problem We Solve | 解决的问题 | 解决的问题
 
-### 1. Technical Co-Founder 🧑‍💻
+**English:**
+- 💼 **For Sellers**: Have unused AI subscriptions? Sell to us at **30%** of retail price
+- 💰 **For Buyers**: Need AI API? Buy at **50%** of official prices
+- 🏪 **Platform**: Earns **20%** margin on every transaction
 
-**What we're looking for:**
-- Full-stack developer with experience in:
-  - Payment systems / Fintech
-  - API Gateway development
-  - Blockchain (USDT/TRC20) integration
-  
-**What you get:**
-- 20-30% equity (negotiable)
-- Early-stage startup experience
-- Direct impact on product decisions
+**中文:**
+- 💼 **卖家**：有闲置的AI订阅？按官方价格的**30%**收购
+- 💰 **买家**：需要AI API？按官方价格的**50%**销售
+- 🏪 **平台**：每笔交易赚取**20%**利润
 
-### 2. Business Development Partner 📈
+**日本語:**
+- 💼 **卖家**：未使用のAIサブスクリプション？市場価格の**30%**で買い取り
+- 💰 **买家**：AI APIが必要？市場価格の**50%**でお客户提供
+- 🏪 **プラットフォーム**：すべての取引で**20%**のマージン
 
-**What we're looking for:**
+**Target Market: Japan** 🇯🇵 | 目标市场：日本 | 対象市場：日本
+
+---
+
+## 💰 Business Model | 商业模式 | ビジネスモデル
+
+**English:**
+Seller sells $100/month subscription → TokenBank buys for $30 (30%) → Buyer pays $50 (50%) → Platform earns $20 (40% margin)
+
+**中文:**
+卖家$100/月的订阅 → TokenBank以30%收购($30) → 买家支付50%($50) → 平台赚取$20(40%利润)
+
+**日本語:**
+卖家が月額$100のサブスクリプション → TokenBankが30%で收购($30) → 买家が50%で支付($50) → プラットフォームが$20赚取(40%マージン)
+
+---
+
+## 🤝 We're Looking For | 招募合作伙伴 | パートナー募集
+
+### 🧑‍💻 Technical Co-Founder | 技术合伙人 | 技術共同創業者
+
+**English:**
+- Full-stack developer with fintech/payment experience
+- API Gateway development skills
+- Blockchain (USDT/TRC20) integration experience
+- **Equity: 20-30% (negotiable)**
+
+**中文:**
+- 有金融支付系统开发经验的全栈工程师
+- 熟悉 API 网关开发
+- 有区块链（USDT/TRC20）集成经验
+- **股份：20-30%（可协商）**
+
+**日本語:**
+- 金融決済システム開発の経験があるフルスタック開発者
+- APIゲートウェイ開発スキル
+- ブロックチェーン（USDT/TRC20）統合の 경험
+- **株式：20-30%（相談可）**
+
+---
+
+### 📈 Business Development Partner | 业务发展伙伴 | ビジネス開発パートナー
+
+**English:**
 - Experience in Japan tech market
 - Network with AI companies or developers
 - Understanding of API marketplace dynamics
 
-### 3. Early Adopters 🚀
+**中文:**
+- 日本科技市场经验
+- AI公司或开发者人脉
+- 了解API市场运作
 
-**If you:**
+**日本語:**
+- 日本テック市場での経験
+- AI企業や開発者とのネットワーク
+- APIマーケットのダイナミクスへの理解
+
+---
+
+### 🚀 Early Adopters | 早期用户 | 早期ユーザー
+
+**English:**
 - Have unused AI API subscriptions
 - Need affordable AI API access
 - Want to be our beta user
 
-**Contact us!**
+**中文:**
+- 有闲置的AI API订阅额度
+- 需要便宜的AI API接入
+- 想成为我们的测试用户
+
+**日本語:**
+- 未使用のAI APIサブスクリプションを持っている
+- 手頃なAI APIアクセスが必要
+- ベータ版ユーザーになりたい
 
 ---
 
-## 🛠 Tech Stack (For Reference)
+## 🌟 Our Vision | 我们的愿景 | 私たちの愿景
+
+**English:**
+We believe AI should be accessible to everyone. By creating a liquid market for AI API credits, we help companies monetize unused resources and give developers affordable access to powerful AI.
+
+**中文:**
+我们相信AI应该普惠所有人。通过创建AI API额度的流通市场，我们帮助公司变现闲置资源，让开发者以可承受的价格使用强大的AI。
+
+**日本語:**
+私たちはAIがすべての人にアクセス可能であるべきだと信じています。AI APIクレジットの流動的な市場を作成することで、企業が未使用のリソースを収益化し、開発者が手頃な価格でパワフルなAIにアクセスできるようになります。
+
+---
+
+## 📊 Current Status | 当前进度 | 現在のステータス
+
+| Feature | Status |
+|---------|--------|
+| User Registration/Login | ✅ |
+| Seller Subscription Listing | ✅ |
+| Buyer Purchase Flow | ✅ |
+| USDT Wallet & Deposit | ✅ |
+| Seller Withdrawal | ✅ |
+| API Key Management | 🔄 |
+| API Proxy Gateway | 🔄 |
+| Auto USDT Confirmation | 🔄 |
+
+---
+
+## 🛠 Tech Stack | 技术栈 | テックスタック
 
 | Component | Technology |
 |-----------|------------|
@@ -119,131 +230,57 @@ By creating a liquid market for AI API credits, we:
 | Database | PostgreSQL |
 | Blockchain | Tron (USDT TRC20) |
 | Auth | JWT |
-| i18n | Chinese, English, Japanese |
+| Languages | 中文, English, 日本語 |
 
 ---
 
-## 📊 Current Status
-
-| Feature | Status |
-|---------|--------|
-| User Registration/Login | ✅ Complete |
-| Seller Subscription Listing | ✅ Complete |
-| Buyer Purchase Flow | ✅ Complete |
-| USDT Wallet & Deposit | ✅ Complete |
-| Seller Withdrawal | ✅ Complete |
-| API Key Management | 🔄 In Progress |
-| API Proxy Gateway | 🔄 Planned |
-| USDT Blockchain Auto-Confirm | 🔄 Planned |
-
-**Platform Status**: MVP Development
-
----
-
-## 📁 Project Structure (For Partners)
+## 📁 Project Structure | 项目结构 | プロジェクト構造
 
 ```
 TokenBank/
-├── frontend/           # Next.js web app (React 18)
-├── backend/            # Express.js API server
-├── docker-compose.yml  # PostgreSQL setup
-└── docs/               # Architecture docs
+├── frontend/           # Next.js web app
+├── backend/            # Express.js API
+├── docker-compose.yml  # PostgreSQL
+└── docs/               # Documentation
 ```
 
 ---
 
-## 🌏 Multi-Language Support
+## 📞 Contact | 联系方式 | お問い合わせ
 
-- 🇨🇳 中文 (Chinese)
-- 🇺🇸 English
-- 🇯🇵 日本語 (Japanese)
-
----
-
-## 📞 Contact
-
-**Looking for**: Technical co-founders, business partners, early users
-
-**How to reach us**:
-- 📧 Email: [Your email here]
-- 💬 GitHub Issues: For technical discussions
+**English:**
+- 📧 Email: [Your email]
+- 💬 GitHub Issues
 - 🐦 Twitter: [Your Twitter]
 
----
+**中文:**
+- 📧 邮箱：[你的邮箱]
+- 💬 GitHub Issues
+- 🐦 推特：[你的推特]
 
-## 📄 License
-
-MIT License - Feel free to use, modify, and distribute
-
----
-
-## ⭐ Support Us
-
-If you find this project interesting:
-- **Star** this repository ⭐
-- **Watch** for updates 👀
-- **Share** with your network 📢
+**日本語:**
+- 📧 メール：[あなたのメール]
+- 💬 GitHub Issues
+- 🐦 Twitter：[あなたのTwitter]
 
 ---
 
-# 日本語
+## ⭐ Support Us | 支持我们 | サポート
 
-## TokenBankとは？
+**English:**
+If you find this project interesting, star this repository and share with your network!
 
-TokenBankは、AI APIクレジットを取引する**ピアツーピア市場**です。
+**中文:**
+如果你对这个项目感兴趣，请给仓库点star，并分享给身边的人！
 
-- 🤖 **卖家**: 未使用のAIサブスクリプションがありますか？市場価格の**30%**でを買い取りします
-- 💰 **买家**: AI APIが必要ですか？市場価格の**50%**でお客户提供します
-- 🏪 **プラットフォーム**: すべての取引で**20%**のマージンを獲得
-
-**対象市場：日本** 🇯🇵
-
-### 合作伙伴募集
-
-現在、以下のパートナー様を探しております：
-- 技術共同創業者（股份有）
-- ビジネス開発パートナー
-- 早期ユーザー
+**日本語:**
+このプロジェクトが興味深いと思った方は、レポジトリにstarを付けて、ネットワークで共有してください！
 
 ---
 
-# English
+## 📄 License | 许可证 | ライセンス
 
-## What is TokenBank?
-
-TokenBank is a **peer-to-peer marketplace** for trading AI API credits.
-
-- 🤖 **Sellers**: Have unused AI subscriptions? We buy at **30%** of retail price
-- 💰 **Buyers**: Need AI API access? Buy at **50%** of official prices
-- 🏪 **Platform**: Earns **20%** margin on every transaction
-
-**Target Market: Japan** 🇯🇵
-
-### We're Looking For
-
-- **Technical Co-Founder** - Full-stack developer with fintech/payment experience
-- **Business Development Partner** - Japan tech market network
-- **Early Adopters** - Have unused AI API quotas or need affordable AI access
-
----
-
-# 中文
-
-## TokenBank是什么？
-
-TokenBank是一个**AI API额度交易平台**。
-
-- 🤖 **卖家**：有闲置的AI订阅？按官方价格的**30%**收购
-- 💰 **买家**：需要AI API？按官方价格的**50%**销售
-- 🏪 **平台**：每笔交易赚取**20%**利润
-
-**目标市场：日本** 🇯🇵
-
-### 招募合作伙伴
-
-- **技术联合创始人** - 有支付/金融系统开发经验
-- **业务发展伙伴** - 日本科技市场人脉
-- **早期用户** - 有闲置AI额度或需要廉价AI接入
+MIT License | MIT 许可证 | MITライセンス
 
 ---
 
